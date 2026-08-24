@@ -1,0 +1,17 @@
+{
+  "name": "mediquick-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Root helper scripts for running MediQuick's backend and frontend together in development.",
+  "scripts": {
+    "install:all": "npm install --prefix backend && npm install --prefix hospital-management",
+    "dev:backend": "npm run dev --prefix backend",
+    "dev:frontend": "npm run dev --prefix hospital-management",
+    "dev": "concurrently -n backend,frontend -c green,cyan \"npm:dev:backend\" \"npm:dev:frontend\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.0"
+  },
+  "author": "Prakhyat Mittal",
+  "license": "MIT"
+}
