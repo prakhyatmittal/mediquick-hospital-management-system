@@ -1,0 +1,79 @@
+/* 🌐 Full Page Styling */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f9ff; /* Light blue background */
+  color: #1e3a8a;            /* Navy blue text */
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+/* 🧱 App Root Container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* 🏥 Logo Styling */
+.logo {
+  height: 5em;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* 🧾 Reusable Card */
+.card {
+  padding: 2rem;
+  border-radius: 1rem;
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.1); /* blue-500 @ 10% */
+  border: 1px solid #cbd5e1; /* slate-300 */
+  text-align: left;
+}
+
+/* 📘 Informational Text */
+.read-the-docs {
+  color: #64748b; /* slate-500 */
+  font-size: 0.9rem;
+}
+
+/* 🔗 Smooth Link Hover */
+nav a {
+  transition: color 0.2s ease-in-out;
+}
+
+/* ✅ Remove Default Focus Ring */
+button:focus,
+a:focus {
+  outline: none;
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #3b82f6; /* Tailwind blue-500 */
+  outline-offset: 2px;
+}
+
+/* 🧭 Navbar Element Visibility */
+button,
+a {
+  opacity: 1 !important;
+  visibility: visible !important;
+}
+
+/* 📱 Responsive Adjustments */
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .logo {
+    height: 4em;
+  }
+}

@@ -1,0 +1,54 @@
+/* Apply background to the full page */
+html, body {
+  margin: 0;
+  padding: 0;
+  background-color: #f0f9ff;
+}
+
+/* App Container */
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e3a8a;
+}
+
+/* Logo Styling */
+.logo {
+  height: 5em;
+  margin-bottom: 1rem;
+  transition: transform 0.3s ease-in-out;
+}
+
+.logo:hover {
+  transform: scale(1.05);
+}
+
+/* Card styling (fallback if used outside Tailwind) */
+.card {
+  padding: 2rem;
+  border-radius: 1rem;
+  background-color: white;
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.1);
+  border: 1px solid #cbd5e1;
+  text-align: left;
+}
+
+/* Informational text */
+.read-the-docs {
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+/* Responsive adjustment */
+@media (max-width: 768px) {
+  #root {
+    padding: 1rem;
+  }
+
+  .logo {
+    height: 4em;
+  }
+}
